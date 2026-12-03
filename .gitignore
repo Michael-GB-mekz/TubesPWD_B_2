@@ -1,0 +1,6 @@
+uploads/*
+!uploads/.gitkeep
+.vscode/
+.claude/
+.env
+Thumbs.db
